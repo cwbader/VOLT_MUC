@@ -1,0 +1,959 @@
+party_no,party,pos,birth_year,raw,age_approx,age_min,age_max
+1,Christlich-Soziale Union in Bayern e.V.,1,1976,"Baumgärtner Clemens, 1976",50,49,50
+1,Christlich-Soziale Union in Bayern e.V.,2,1975,"Pretzl Manuel, 1975",51,50,51
+1,Christlich-Soziale Union in Bayern e.V.,3,1959,"Dr. Menges Evelyne, 1959",67,66,67
+1,Christlich-Soziale Union in Bayern e.V.,4,1987,"Mirlach Veronika, 1987",39,38,39
+1,Christlich-Soziale Union in Bayern e.V.,5,1962,"Schmid Thomas, 1962",64,63,64
+1,Christlich-Soziale Union in Bayern e.V.,6,1962,"Grimm Ulrike, 1962",64,63,64
+1,Christlich-Soziale Union in Bayern e.V.,7,1982,"Agerer Leo, 1982",44,43,44
+1,Christlich-Soziale Union in Bayern e.V.,8,1967,"Gastl Armin, 1967",59,58,59
+1,Christlich-Soziale Union in Bayern e.V.,9,1983,"Kriesel Sebastian, 1983",43,42,43
+1,Christlich-Soziale Union in Bayern e.V.,10,1991,"Ewald Fabian, 1991",35,34,35
+1,Christlich-Soziale Union in Bayern e.V.,11,1983,"Schall Sebastian, 1983",43,42,43
+1,Christlich-Soziale Union in Bayern e.V.,12,1992,"Kiefer Laurenz, 1992",34,33,34
+1,Christlich-Soziale Union in Bayern e.V.,13,1985,"Luther Jens, 1985",41,40,41
+1,Christlich-Soziale Union in Bayern e.V.,14,1964,"Kaum Winfried, 1964",62,61,62
+1,Christlich-Soziale Union in Bayern e.V.,15,1998,"Livadas Sara, 1998",28,27,28
+1,Christlich-Soziale Union in Bayern e.V.,16,1975,"Dzeba Michael, 1975",51,50,51
+1,Christlich-Soziale Union in Bayern e.V.,17,1991,"Stadler Matthias, 1991",35,34,35
+1,Christlich-Soziale Union in Bayern e.V.,18,1967,"Gaßmann Alexandra, 1967",59,58,59
+1,Christlich-Soziale Union in Bayern e.V.,19,1978,"Babor Andreas, 1978",48,47,48
+1,Christlich-Soziale Union in Bayern e.V.,20,1979,"Bär Sabine, 1979",47,46,47
+1,Christlich-Soziale Union in Bayern e.V.,21,1971,"Zöller Christian, 1971",55,54,55
+1,Christlich-Soziale Union in Bayern e.V.,22,1975,"Demir Nihat, 1975",51,50,51
+1,Christlich-Soziale Union in Bayern e.V.,23,1967,"Dr. Haberland Michael, 1967",59,58,59
+1,Christlich-Soziale Union in Bayern e.V.,24,1967,"Balidemaj Delija, 1967",59,58,59
+1,Christlich-Soziale Union in Bayern e.V.,25,1965,"Micksch Andreas, 1965",61,60,61
+1,Christlich-Soziale Union in Bayern e.V.,26,2000,"Ploenes Antonia, 2000",26,25,26
+1,Christlich-Soziale Union in Bayern e.V.,27,1990,"Waldner Antonia, 1990",36,35,36
+1,Christlich-Soziale Union in Bayern e.V.,28,1972,"Hammer Hans, 1972",54,53,54
+1,Christlich-Soziale Union in Bayern e.V.,29,1970,"Ziegler Stefan, 1970",56,55,56
+1,Christlich-Soziale Union in Bayern e.V.,30,1996,"Pangerl Elisabeth, 1996",30,29,30
+1,Christlich-Soziale Union in Bayern e.V.,31,1996,"Obersojer Bettina, 1996",30,29,30
+1,Christlich-Soziale Union in Bayern e.V.,32,1958,"Reissl Alexander, 1958",68,67,68
+1,Christlich-Soziale Union in Bayern e.V.,33,1996,"Windsperger Philip, 1996",30,29,30
+1,Christlich-Soziale Union in Bayern e.V.,34,1977,"Gradl Nikolaus, 1977",49,48,49
+1,Christlich-Soziale Union in Bayern e.V.,35,1959,"Schabl Rudolf, 1959",67,66,67
+1,Christlich-Soziale Union in Bayern e.V.,36,1997,"Schwerthöffer Jakob, 1997",29,28,29
+1,Christlich-Soziale Union in Bayern e.V.,37,1987,"Wimmer Florian, 1987",39,38,39
+1,Christlich-Soziale Union in Bayern e.V.,38,1973,"Hörl Andreas, 1973",53,52,53
+1,Christlich-Soziale Union in Bayern e.V.,39,1971,"Schöner Andrea, 1971",55,54,55
+1,Christlich-Soziale Union in Bayern e.V.,40,1973,"Benicke Oliver, 1973",53,52,53
+1,Christlich-Soziale Union in Bayern e.V.,41,1998,"Walter Victoria, 1998",28,27,28
+1,Christlich-Soziale Union in Bayern e.V.,42,1965,"Rüdinger Ferdinand, 1965",61,60,61
+1,Christlich-Soziale Union in Bayern e.V.,43,1974,"Draghioiu Adrian-Stefan, 1974",52,51,52
+1,Christlich-Soziale Union in Bayern e.V.,44,1961,"Tietze Britta, 1961",65,64,65
+1,Christlich-Soziale Union in Bayern e.V.,45,1981,"Schröder Ulf, 1981",45,44,45
+1,Christlich-Soziale Union in Bayern e.V.,46,1971,"Ring Florian, 1971",55,54,55
+1,Christlich-Soziale Union in Bayern e.V.,47,1987,"Dr. Pilsinger Stephan, 1987",39,38,39
+1,Christlich-Soziale Union in Bayern e.V.,48,1984,"Rekittke Steffen, 1984",42,41,42
+1,Christlich-Soziale Union in Bayern e.V.,49,1989,"Völkl Anne, 1989",37,36,37
+1,Christlich-Soziale Union in Bayern e.V.,50,1970,"Meyer Beate, 1970",56,55,56
+1,Christlich-Soziale Union in Bayern e.V.,51,1958,"Thalmeir Wolfgang, 1958",68,67,68
+1,Christlich-Soziale Union in Bayern e.V.,52,1969,"Wolfrum Claudius, 1969",57,56,57
+1,Christlich-Soziale Union in Bayern e.V.,53,1986,"Wagner Alice, 1986",40,39,40
+1,Christlich-Soziale Union in Bayern e.V.,54,1956,"Kuhn Barbara, 1956",70,69,70
+1,Christlich-Soziale Union in Bayern e.V.,55,1990,"Spiegel-Luttringer Annamaria, 1990",36,35,36
+1,Christlich-Soziale Union in Bayern e.V.,56,1978,"Müller Christine, 1978",48,47,48
+1,Christlich-Soziale Union in Bayern e.V.,57,1990,"Rast Florian, 1990",36,35,36
+1,Christlich-Soziale Union in Bayern e.V.,58,1958,"Kuhn Karl-Josef, 1958",68,67,68
+1,Christlich-Soziale Union in Bayern e.V.,59,1969,"Nasko Sabine, 1969",57,56,57
+1,Christlich-Soziale Union in Bayern e.V.,60,1983,"Peçenek Necmi, 1983",43,42,43
+1,Christlich-Soziale Union in Bayern e.V.,61,1956,"Kainz Heike, 1956",70,69,70
+1,Christlich-Soziale Union in Bayern e.V.,62,1973,"Schwarzhuber Alois, 1973",53,52,53
+1,Christlich-Soziale Union in Bayern e.V.,63,1945,"Dr. Matis Ulrike, 1945",81,80,81
+1,Christlich-Soziale Union in Bayern e.V.,64,2000,"Jehle Frederik, 2000",26,25,26
+1,Christlich-Soziale Union in Bayern e.V.,65,1992,"Scheurich Kevin, 1992",34,33,34
+1,Christlich-Soziale Union in Bayern e.V.,66,1964,"Radeck Gabriele, 1964",62,61,62
+1,Christlich-Soziale Union in Bayern e.V.,67,1999,"Brusis Sophia, 1999",27,26,27
+1,Christlich-Soziale Union in Bayern e.V.,68,1991,"Singh Anshika, 1991",35,34,35
+1,Christlich-Soziale Union in Bayern e.V.,69,1981,"Köse Neslihan, 1981",45,44,45
+1,Christlich-Soziale Union in Bayern e.V.,70,1981,"Knesewitsch Alexander, 1981",45,44,45
+1,Christlich-Soziale Union in Bayern e.V.,71,1987,"Lirawi Nima, 1987",39,38,39
+1,Christlich-Soziale Union in Bayern e.V.,72,1998,"Berscheid Christian, 1998",28,27,28
+1,Christlich-Soziale Union in Bayern e.V.,73,1960,"Schillinger-Jochner Monika, 1960",66,65,66
+1,Christlich-Soziale Union in Bayern e.V.,74,1946,"Stengel Brigitte, 1946",80,79,80
+1,Christlich-Soziale Union in Bayern e.V.,75,1973,"Gürtler Britta, 1973",53,52,53
+1,Christlich-Soziale Union in Bayern e.V.,76,1969,"Dr. Peterson Bela, 1969",57,56,57
+1,Christlich-Soziale Union in Bayern e.V.,77,1970,"Mittag Gerhard, 1970",56,55,56
+1,Christlich-Soziale Union in Bayern e.V.,78,1980,"Bauer Philipp, 1980",46,45,46
+1,Christlich-Soziale Union in Bayern e.V.,79,1970,"Dr. Martin Stefanie, 1970",56,55,56
+1,Christlich-Soziale Union in Bayern e.V.,80,1969,"Rauhut Stephan, 1969",57,56,57
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,1,1987,"Staufenbiel Andreas, 1987",39,38,39
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,2,1988,"Bender-Schwering Loraine, 1988",38,37,38
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,3,1968,"Jung Roland, 1968",58,57,58
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,4,1966,"Panzer Richard, 1966",60,59,60
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,5,1971,"Utz Pia, 1971",55,54,55
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,6,1968,"Dr. Schnebel Karin, 1968",58,57,58
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,7,1967,"Blasi Martin, 1967",59,58,59
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,8,1963,"Wehmeyer Kerstin, 1963",63,62,63
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,9,1958,"Mehling Hans-Peter, 1958",68,67,68
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,10,1959,"Dr. Piazolo Michael, 1959",67,66,67
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,11,1971,"Dr. Olhausen Manuela, 1971",55,54,55
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,12,1965,"Döll Rolf-Peter, 1965",61,60,61
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,13,1967,"Müller Harald, 1967",59,58,59
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,14,1984,"Werner Xystus, 1984",42,41,42
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,15,2000,"Sharma Mansi, 2000",26,25,26
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,16,2004,"Neureuther Eva, 2004",22,21,22
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,17,1965,"Heller-Jung Michaela, 1965",61,60,61
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,18,1950,"Mantel Walther, 1950",76,75,76
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,19,1993,"Schmöller Hans, 1993",33,32,33
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,20,1971,"Tschunke Oliver, 1971",55,54,55
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,21,1949,"Gottstein Eva, 1949",77,76,77
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,22,1962,"Ewald Regine, 1962",64,63,64
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,23,1986,"Lettenmayer Richard, 1986",40,39,40
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,24,1973,"Herrmann Evi, 1973",53,52,53
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,25,1954,"Weigand Werner, 1954",72,71,72
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,26,1970,"Dziuba Viola, 1970",56,55,56
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,27,1978,"Steinl Frank, 1978",48,47,48
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,28,2004,"Murr Matthias, 2004",22,21,22
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,29,1951,"Michelfeit Ingeborg, 1951",75,74,75
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,30,1983,"Maghazehi Giv, 1983",43,42,43
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,31,1966,"Dr. Müller Andreas, 1966",60,59,60
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,32,2003,"Hartinger Ann-Sophie, 2003",23,22,23
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,33,1976,"Dr. Leischner Ulrich, 1976",50,49,50
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,34,1982,"Airinei Simona-Gabriela, 1982",44,43,44
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,35,2007,"Schnebel Eleamalou, 2007",19,18,19
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,36,1978,"Tröbinger Philipp, 1978",48,47,48
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,37,1982,"Pinkow-Margerie Felix, 1982",44,43,44
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,38,1961,"Kokorsch Hanna-Elisabeth, 1961",65,64,65
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,39,2004,"Falch Juri, 2004",22,21,22
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,40,1966,"Dr. Walter Marc, 1966",60,59,60
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,41,1956,"Krüger Erika, 1956",70,69,70
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,42,1968,"Gröne Martin, 1968",58,57,58
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,43,1968,"Blasi Mirian, 1968",58,57,58
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,44,1966,"Hauber Ingeborg, 1966",60,59,60
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,45,1965,"Kulzer Michael, 1965",61,60,61
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,46,1956,"Gruber Johann, 1956",70,69,70
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,47,1948,"Lieber Franziska, 1948",78,77,78
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,48,1964,"Wahler Michael, 1964",62,61,62
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,49,1958,"Zelger Renate, 1958",68,67,68
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,50,1987,"Kiening Armin, 1987",39,38,39
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,51,1956,"Bude Edwin, 1956",70,69,70
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,52,1990,"Traubeck Tamara, 1990",36,35,36
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,53,1960,"Hackl Michael, 1960",66,65,66
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,54,1972,"Depuhl Monika, 1972",54,53,54
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,55,1967,"Molnar Tobias, 1967",59,58,59
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,56,1955,"Braun Monika, 1955",71,70,71
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,57,1974,"Reichert Till, 1974",52,51,52
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,58,1959,"Margrandner Doris, 1959",67,66,67
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,59,1979,"Lindinger Johannes, 1979",47,46,47
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,60,1980,"Kunz Martin, 1980",46,45,46
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,61,1953,"Schwar Marianne, 1953",73,72,73
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,62,1952,"Schwar Herta, 1952",74,73,74
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,63,1968,"Schlaile Helmut, 1968",58,57,58
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,64,1961,"Lang Lieselotte, 1961",65,64,65
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,65,1954,"Böck Wilhelm, 1954",72,71,72
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,66,1977,"Kirnberger Simon, 1977",49,48,49
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,67,1968,"Seidel Silvana, 1968",58,57,58
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,68,1961,"Tillmann Ulrike, 1961",65,64,65
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,69,1985,"Wittmann Daniela, 1985",41,40,41
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,70,1968,"Sinzinger Wolfgang, 1968",58,57,58
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,71,1980,"Dueñas Martin Del Campo Alejandro, 1980",46,45,46
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,72,1990,"Memmel Alisa, 1990",36,35,36
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,73,1946,"Zelger Walter, 1946",80,79,80
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,74,1992,"Quirin Hannah, 1992",34,33,34
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,75,1953,"Kußmaul Wilhelm, 1953",73,72,73
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,76,1969,"Utz Wolfgang, 1969",57,56,57
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,77,1945,"Brenner Heinz, 1945",81,80,81
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,78,1941,"Dr. Höhnberg Ulrich, 1941",85,84,85
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,79,1953,"Gurtner Johann, 1953",73,72,73
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,80,1941,"Wittmayer Georg, 1941",85,84,85
+3,Alternative für Deutschland,1,1977,"Stanke Daniel, 1977",49,48,49
+3,Alternative für Deutschland,2,1963,"Schäfer Jörg, 1963",63,62,63
+3,Alternative für Deutschland,3,1960,"Machyan Jitka, 1960",66,65,66
+3,Alternative für Deutschland,4,1974,"Christoph Christian, 1974",52,51,52
+3,Alternative für Deutschland,5,1957,"Dr. Ditges Peter, 1957",69,68,69
+3,Alternative für Deutschland,6,1966,"Albracht Manuela, 1966",60,59,60
+3,Alternative für Deutschland,7,1962,"Weber Horst, 1962",64,63,64
+3,Alternative für Deutschland,8,1965,"Klemp Roland, 1965",61,60,61
+3,Alternative für Deutschland,9,1967,"Dr. Reich Peter, 1967",59,58,59
+3,Alternative für Deutschland,10,1954,"Henkel Ulrich, 1954",72,71,72
+3,Alternative für Deutschland,11,1959,"Paul Christian, 1959",67,66,67
+3,Alternative für Deutschland,12,1963,"Nickl Thomas, 1963",63,62,63
+3,Alternative für Deutschland,13,1957,"Müller Albert, 1957",69,68,69
+3,Alternative für Deutschland,14,1967,"Bößenecker Rosalie, 1967",59,58,59
+3,Alternative für Deutschland,15,2004,"Strauf Luca, 2004",22,21,22
+3,Alternative für Deutschland,16,1958,"Baack Thomas, 1958",68,67,68
+3,Alternative für Deutschland,17,1969,"Lösekann Thomas, 1969",57,56,57
+3,Alternative für Deutschland,18,1959,"Mattes Brunhilde, 1959",67,66,67
+3,Alternative für Deutschland,19,1959,"Prommersberger Ludwig, 1959",67,66,67
+3,Alternative für Deutschland,20,1972,"Sertl Hans-Peter, 1972",54,53,54
+3,Alternative für Deutschland,21,1986,"Funke Kevin, 1986",40,39,40
+3,Alternative für Deutschland,22,1992,"Angermeier Marvin, 1992",34,33,34
+3,Alternative für Deutschland,23,1946,"Swoboda Uwe, 1946",80,79,80
+3,Alternative für Deutschland,24,1981,"Frankenstein Robert, 1981",45,44,45
+3,Alternative für Deutschland,25,1977,"Söllner Denise, 1977",49,48,49
+3,Alternative für Deutschland,26,1975,"Stangl Eva-Maria, 1975",51,50,51
+3,Alternative für Deutschland,27,1967,"Aab Albert, 1967",59,58,59
+3,Alternative für Deutschland,28,1952,"Dr. Neudecker Manfred, 1952",74,73,74
+3,Alternative für Deutschland,29,1950,"Vollmer Kurt, 1950",76,75,76
+3,Alternative für Deutschland,30,1956,"Hager Gerhard, 1956",70,69,70
+3,Alternative für Deutschland,31,1951,"Wolf Lieselotte, 1951",75,74,75
+3,Alternative für Deutschland,32,1963,"Albracht Dieter, 1963",63,62,63
+3,Alternative für Deutschland,33,1981,"Sax Kirsten, 1981",45,44,45
+3,Alternative für Deutschland,34,1997,"Lang Vincent, 1997",29,28,29
+3,Alternative für Deutschland,35,1963,"Wu Pengfei, 1963",63,62,63
+3,Alternative für Deutschland,36,1979,"Unzner Christian, 1979",47,46,47
+3,Alternative für Deutschland,37,1964,"Braun Manfred, 1964",62,61,62
+3,Alternative für Deutschland,38,1967,"Pieczonka Matthias, 1967",59,58,59
+3,Alternative für Deutschland,39,1953,"Wambach Maria, 1953",73,72,73
+3,Alternative für Deutschland,40,1990,"Hierl Michael, 1990",36,35,36
+3,Alternative für Deutschland,41,1941,"Stiegler Karl-Heinz, 1941",85,84,85
+3,Alternative für Deutschland,42,2000,"Litzenberger Tobias, 2000",26,25,26
+3,Alternative für Deutschland,43,1987,"Walbrunn Markus, 1987",39,38,39
+3,Alternative für Deutschland,44,1976,"Braun Birgit, 1976",50,49,50
+3,Alternative für Deutschland,45,1992,"Schitter Andreas, 1992",34,33,34
+3,Alternative für Deutschland,46,1962,"Denk Ursula, 1962",64,63,64
+3,Alternative für Deutschland,47,1991,"Dierkes René, 1991",35,34,35
+3,Alternative für Deutschland,48,1987,"Beyer Christian, 1987",39,38,39
+3,Alternative für Deutschland,49,1967,"Prommersberger Jana, 1967",59,58,59
+3,Alternative für Deutschland,50,1969,"Dirrigl Wolfgang, 1969",57,56,57
+4,BÜNDNIS 90/DIE GRÜNEN,1,1987,"Fuchs Mona, 1987",39,38,39
+4,BÜNDNIS 90/DIE GRÜNEN,2,1990,"Krause Dominik, 1990",36,35,36
+4,BÜNDNIS 90/DIE GRÜNEN,3,1997,"Nitsche Clara, 1997",29,28,29
+4,BÜNDNIS 90/DIE GRÜNEN,4,1983,"Weisenburger Sebastian, 1983",43,42,43
+4,BÜNDNIS 90/DIE GRÜNEN,5,1970,"Stöhr Sibylle, 1970",56,55,56
+4,BÜNDNIS 90/DIE GRÜNEN,6,1966,"Süß David, 1966",60,59,60
+4,BÜNDNIS 90/DIE GRÜNEN,7,1984,"Greif Judith, 1984",42,41,42
+4,BÜNDNIS 90/DIE GRÜNEN,8,1965,"Smolka Christian, 1965",61,60,61
+4,BÜNDNIS 90/DIE GRÜNEN,9,1969,"Gökmenoğlu Nimet, 1969",57,56,57
+4,BÜNDNIS 90/DIE GRÜNEN,10,1999,"Stradtner Lorenz, 1999",27,26,27
+4,BÜNDNIS 90/DIE GRÜNEN,11,1955,"Pilz-Strasser Angelika, 1955",71,70,71
+4,BÜNDNIS 90/DIE GRÜNEN,12,1961,"Brem Beppo, 1961",65,64,65
+4,BÜNDNIS 90/DIE GRÜNEN,13,1971,"Berger Anja, 1971",55,54,55
+4,BÜNDNIS 90/DIE GRÜNEN,14,1988,"Schönemann Florian, 1988",38,37,38
+4,BÜNDNIS 90/DIE GRÜNEN,15,1965,"Dr. Weiß Susanne, 1965",61,60,61
+4,BÜNDNIS 90/DIE GRÜNEN,16,1989,"Celik Serzan, 1989",37,36,37
+4,BÜNDNIS 90/DIE GRÜNEN,17,1966,"Harper Ursula, 1966",60,59,60
+4,BÜNDNIS 90/DIE GRÜNEN,18,1971,"Mühlhaus Jens, 1971",55,54,55
+4,BÜNDNIS 90/DIE GRÜNEN,19,1989,"Romano Carmen, 1989",37,36,37
+4,BÜNDNIS 90/DIE GRÜNEN,20,1973,"Lüttig Mo, 1973",53,52,53
+4,BÜNDNIS 90/DIE GRÜNEN,21,1980,"Lux Gudrun, 1980",46,45,46
+4,BÜNDNIS 90/DIE GRÜNEN,22,1994,"Gruber Aria, 1994",32,31,32
+4,BÜNDNIS 90/DIE GRÜNEN,23,1982,"Dr. Vocht Johanna, 1982",44,43,44
+4,BÜNDNIS 90/DIE GRÜNEN,24,1990,"Ostermeier Frederik, 1990",36,35,36
+4,BÜNDNIS 90/DIE GRÜNEN,25,1959,"Langmeier Sofie, 1959",67,66,67
+4,BÜNDNIS 90/DIE GRÜNEN,26,1972,"Züchner Martin, 1972",54,53,54
+4,BÜNDNIS 90/DIE GRÜNEN,27,1971,"Dr. Schuster-Brandis Anais, 1971",55,54,55
+4,BÜNDNIS 90/DIE GRÜNEN,28,1985,"Faltin Linda, 1985",41,40,41
+4,BÜNDNIS 90/DIE GRÜNEN,29,1983,"Wachelka Emily, 1983",43,42,43
+4,BÜNDNIS 90/DIE GRÜNEN,30,1987,"Norden Fabian, 1987",39,38,39
+4,BÜNDNIS 90/DIE GRÜNEN,31,1957,"Dr. Unterberg Renate, 1957",69,68,69
+4,BÜNDNIS 90/DIE GRÜNEN,32,1963,"Bickelbacher Paul, 1963",63,62,63
+4,BÜNDNIS 90/DIE GRÜNEN,33,1976,"Goldstein Ulrike, 1976",50,49,50
+4,BÜNDNIS 90/DIE GRÜNEN,34,1976,"Voßeler Andreas, 1976",50,49,50
+4,BÜNDNIS 90/DIE GRÜNEN,35,1939,"Krauss Gunda, 1939",87,86,87
+4,BÜNDNIS 90/DIE GRÜNEN,36,1998,"Moser Samuel, 1998",28,27,28
+4,BÜNDNIS 90/DIE GRÜNEN,37,1980,"Hoffmann Kerstin, 1980",46,45,46
+4,BÜNDNIS 90/DIE GRÜNEN,38,1977,"Aichwalder Alexander, 1977",49,48,49
+4,BÜNDNIS 90/DIE GRÜNEN,39,1970,"Callam Anja, 1970",56,55,56
+4,BÜNDNIS 90/DIE GRÜNEN,40,1953,"Huber Norbert, 1953",73,72,73
+4,BÜNDNIS 90/DIE GRÜNEN,41,1991,"Büchl Franziska, 1991",35,34,35
+4,BÜNDNIS 90/DIE GRÜNEN,42,1968,"Orsolleck Klaus, 1968",58,57,58
+4,BÜNDNIS 90/DIE GRÜNEN,43,1958,"Wenng Sabine, 1958",68,67,68
+4,BÜNDNIS 90/DIE GRÜNEN,44,1960,"Nüßle Werner, 1960",66,65,66
+4,BÜNDNIS 90/DIE GRÜNEN,45,1991,"Freihart Irina, 1991",35,34,35
+4,BÜNDNIS 90/DIE GRÜNEN,46,1970,"Barfus Roland, 1970",56,55,56
+4,BÜNDNIS 90/DIE GRÜNEN,47,1965,"Binder Renate, 1965",61,60,61
+4,BÜNDNIS 90/DIE GRÜNEN,48,1967,"Hartranft Christian, 1967",59,58,59
+4,BÜNDNIS 90/DIE GRÜNEN,49,1961,"Dr. Oehmen Ulrike, 1961",65,64,65
+4,BÜNDNIS 90/DIE GRÜNEN,50,1985,"Schwartz León, 1985",41,40,41
+4,BÜNDNIS 90/DIE GRÜNEN,51,1957,"Hemmerlein Maria, 1957",69,68,69
+4,BÜNDNIS 90/DIE GRÜNEN,52,1978,"Zeiner Thomas, 1978",48,47,48
+4,BÜNDNIS 90/DIE GRÜNEN,53,1989,"Greil Judith, 1989",37,36,37
+4,BÜNDNIS 90/DIE GRÜNEN,54,1973,"Löffler Peter, 1973",53,52,53
+4,BÜNDNIS 90/DIE GRÜNEN,55,1975,"Dr. Hermann Angela, 1975",51,50,51
+4,BÜNDNIS 90/DIE GRÜNEN,56,1962,"Sturm Erika, 1962",64,63,64
+4,BÜNDNIS 90/DIE GRÜNEN,57,1972,"Rudat Alexandra, 1972",54,53,54
+4,BÜNDNIS 90/DIE GRÜNEN,58,1972,"Oostenryck Bernd, 1972",54,53,54
+4,BÜNDNIS 90/DIE GRÜNEN,59,1979,"Dr. Gerstenkorn Hannah, 1979",47,46,47
+4,BÜNDNIS 90/DIE GRÜNEN,60,1960,"Waggershauser Christian, 1960",66,65,66
+4,BÜNDNIS 90/DIE GRÜNEN,61,1990,"Vilgertshofer Florina, 1990",36,35,36
+4,BÜNDNIS 90/DIE GRÜNEN,62,1951,"Datzmann Norbert, 1951",75,74,75
+4,BÜNDNIS 90/DIE GRÜNEN,63,1951,"Dullinger-Oßwald Carmen, 1951",75,74,75
+4,BÜNDNIS 90/DIE GRÜNEN,64,1966,"Gigler Sven-Torsten, 1966",60,59,60
+4,BÜNDNIS 90/DIE GRÜNEN,65,1963,"Ertlmaier Margit, 1963",63,62,63
+4,BÜNDNIS 90/DIE GRÜNEN,66,1976,"Demir Yilmaz, 1976",50,49,50
+4,BÜNDNIS 90/DIE GRÜNEN,67,1965,"Lowitz Claudia, 1965",61,60,61
+4,BÜNDNIS 90/DIE GRÜNEN,68,1956,"Dr. Klug Franz, 1956",70,69,70
+4,BÜNDNIS 90/DIE GRÜNEN,69,1980,"Dr. Jarchow-Pongratz Svenja, 1980",46,45,46
+4,BÜNDNIS 90/DIE GRÜNEN,70,1975,"Spengler Jörg, 1975",51,50,51
+4,BÜNDNIS 90/DIE GRÜNEN,71,1974,"Kurz Susanne, genannt: Sanne 1974",52,51,52
+4,BÜNDNIS 90/DIE GRÜNEN,72,1977,"Blaser Benoit, 1977",49,48,49
+4,BÜNDNIS 90/DIE GRÜNEN,73,1964,"Demirel Gülseren, 1964",62,61,62
+4,BÜNDNIS 90/DIE GRÜNEN,74,1957,"Benker Siegfried, 1957",69,68,69
+4,BÜNDNIS 90/DIE GRÜNEN,75,1956,"Koller Jutta, 1956",70,69,70
+4,BÜNDNIS 90/DIE GRÜNEN,76,1965,"Brosch Andreas, 1965",61,60,61
+4,BÜNDNIS 90/DIE GRÜNEN,77,1989,"Post Julia, 1989",37,36,37
+4,BÜNDNIS 90/DIE GRÜNEN,78,1951,"Monatzeder Josef, genannt: Hep Monatzeder 1951",75,74,75
+4,BÜNDNIS 90/DIE GRÜNEN,79,1982,"Wittig Katharina, 1982",44,43,44
+4,BÜNDNIS 90/DIE GRÜNEN,80,1961,"Neulinger Ludwig, 1961",65,64,65
+5,Sozialdemokratische Partei Deutschlands,1,1958,"Reiter Dieter, 1958",68,67,68
+5,Sozialdemokratische Partei Deutschlands,2,1980,"Dietl Verena, 1980",46,45,46
+5,Sozialdemokratische Partei Deutschlands,3,1988,"Dr. Köning Christian, 1988",38,37,38
+5,Sozialdemokratische Partei Deutschlands,4,1978,"Hübner Anne, 1978",48,47,48
+5,Sozialdemokratische Partei Deutschlands,5,1967,"Hefter Roland, 1967",59,58,59
+5,Sozialdemokratische Partei Deutschlands,6,1996,"Gundi Paula, 1996",30,29,30
+5,Sozialdemokratische Partei Deutschlands,7,1976,"Mentrup Lars, 1976",50,49,50
+5,Sozialdemokratische Partei Deutschlands,8,1971,"Abele Kathrin, 1971",55,54,55
+5,Sozialdemokratische Partei Deutschlands,9,1996,"Celik Arda, 1996",30,29,30
+5,Sozialdemokratische Partei Deutschlands,10,1979,"Burger Simone, 1979",47,46,47
+5,Sozialdemokratische Partei Deutschlands,11,1972,"Lang Felix, 1972",54,53,54
+5,Sozialdemokratische Partei Deutschlands,12,1984,"Odell Lena, 1984",42,41,42
+5,Sozialdemokratische Partei Deutschlands,13,1987,"Trischler Johannes, 1987",39,38,39
+5,Sozialdemokratische Partei Deutschlands,14,1973,"Schmid-Balzert Monika, 1973",53,52,53
+5,Sozialdemokratische Partei Deutschlands,15,1976,"Fuckerieder Pascal, 1976",50,49,50
+5,Sozialdemokratische Partei Deutschlands,16,1970,"Schönfeld-Knor Julia, 1970",56,55,56
+5,Sozialdemokratische Partei Deutschlands,17,1984,"Blomberg Stefan, 1984",42,41,42
+5,Sozialdemokratische Partei Deutschlands,18,1960,"Wenngatz Micky, 1960",66,65,66
+5,Sozialdemokratische Partei Deutschlands,19,1986,"Brysgal Yeshaya, 1986",40,39,40
+5,Sozialdemokratische Partei Deutschlands,20,1978,"Dr. Schmitt-Thiel Julia, 1978",48,47,48
+5,Sozialdemokratische Partei Deutschlands,21,1980,"Lutz Markus, 1980",46,45,46
+5,Sozialdemokratische Partei Deutschlands,22,1985,"Likus Barbara, 1985",41,40,41
+5,Sozialdemokratische Partei Deutschlands,23,1996,"El Sabee Rezchik Lorans, 1996",30,29,30
+5,Sozialdemokratische Partei Deutschlands,24,1984,"Bilenler Dilek, 1984",42,41,42
+5,Sozialdemokratische Partei Deutschlands,25,1985,"Blumenthal Falko, 1985",41,40,41
+5,Sozialdemokratische Partei Deutschlands,26,1992,"Metzler Nele, 1992",34,33,34
+5,Sozialdemokratische Partei Deutschlands,27,1964,"Rupp Peter, 1964",62,61,62
+5,Sozialdemokratische Partei Deutschlands,28,1949,"Wismeyer Georgina-Elisabeth, 1949",77,76,77
+5,Sozialdemokratische Partei Deutschlands,29,2000,"Schmid Leon, 2000",26,25,26
+5,Sozialdemokratische Partei Deutschlands,30,1965,"Vetterle Karin, 1965",61,60,61
+5,Sozialdemokratische Partei Deutschlands,31,1975,"Koether Raoul, 1975",51,50,51
+5,Sozialdemokratische Partei Deutschlands,32,1959,"Kürzdörfer Renate, 1959",67,66,67
+5,Sozialdemokratische Partei Deutschlands,33,1964,"Köster Robert, 1964",62,61,62
+5,Sozialdemokratische Partei Deutschlands,34,1999,"Bichler Maria, 1999",27,26,27
+5,Sozialdemokratische Partei Deutschlands,35,1958,"Kuhn Wolfgang, 1958",68,67,68
+5,Sozialdemokratische Partei Deutschlands,36,1978,"Brüwer Andrea, 1978",48,47,48
+5,Sozialdemokratische Partei Deutschlands,37,1950,"Dr. Bauer Reinhard, 1950",76,75,76
+5,Sozialdemokratische Partei Deutschlands,38,1986,"Dr. Liebchen Nadine, 1986",40,39,40
+5,Sozialdemokratische Partei Deutschlands,39,1991,"Bonigut Matthias, 1991",35,34,35
+5,Sozialdemokratische Partei Deutschlands,40,1980,"Chatziparasidou Christina, 1980",46,45,46
+5,Sozialdemokratische Partei Deutschlands,41,1986,"Kourtoglou Filippos, 1986",40,39,40
+5,Sozialdemokratische Partei Deutschlands,42,1992,"Dükkanci Bilge, 1992",34,33,34
+5,Sozialdemokratische Partei Deutschlands,43,1989,"el Sabbagh Riad, 1989",37,36,37
+5,Sozialdemokratische Partei Deutschlands,44,1990,"Geisperger Lena, 1990",36,35,36
+5,Sozialdemokratische Partei Deutschlands,45,2005,"Coutureau Linus, 2005",21,20,21
+5,Sozialdemokratische Partei Deutschlands,46,1971,"Häringer Karin, 1971",55,54,55
+5,Sozialdemokratische Partei Deutschlands,47,1967,"Poggenpohl Marko, 1967",59,58,59
+5,Sozialdemokratische Partei Deutschlands,48,1960,"Messerschmidt Franziska, 1960",66,65,66
+5,Sozialdemokratische Partei Deutschlands,49,1982,"Gaigl Frederic-Amadeus, 1982",44,43,44
+5,Sozialdemokratische Partei Deutschlands,50,1959,"Hofmann Irmgard, 1959",67,66,67
+5,Sozialdemokratische Partei Deutschlands,51,1952,"Mai Klaus, 1952",74,73,74
+5,Sozialdemokratische Partei Deutschlands,52,1987,"Maktoub-Mirza Sabina, 1987",39,38,39
+5,Sozialdemokratische Partei Deutschlands,53,1963,"Parasidis Alexandros, 1963",63,62,63
+5,Sozialdemokratische Partei Deutschlands,54,2002,"Weksel Michelle, 2002",24,23,24
+5,Sozialdemokratische Partei Deutschlands,55,1995,"Klügl Simon, 1995",31,30,31
+5,Sozialdemokratische Partei Deutschlands,56,2000,"Fuckerieder Marie-Liesse, 2000",26,25,26
+5,Sozialdemokratische Partei Deutschlands,57,1993,"Dr. Stöger Benjamin, 1993",33,32,33
+5,Sozialdemokratische Partei Deutschlands,58,1982,"Lipp Elisabeth, 1982",44,43,44
+5,Sozialdemokratische Partei Deutschlands,59,1973,"Fleischer Georg, 1973",53,52,53
+5,Sozialdemokratische Partei Deutschlands,60,1994,"Knorr-Köning Seija, 1994",32,31,32
+5,Sozialdemokratische Partei Deutschlands,61,1985,"Labsch Robin, 1985",41,40,41
+5,Sozialdemokratische Partei Deutschlands,62,1957,"Reckermann Silvia, 1957",69,68,69
+5,Sozialdemokratische Partei Deutschlands,63,2000,"Islami Altin, 2000",26,25,26
+5,Sozialdemokratische Partei Deutschlands,64,1951,"Dunzinger Gerlinde, 1951",75,74,75
+5,Sozialdemokratische Partei Deutschlands,65,1989,"Müller Tobias, 1989",37,36,37
+5,Sozialdemokratische Partei Deutschlands,66,1969,"Gloor Andrea, 1969",57,56,57
+5,Sozialdemokratische Partei Deutschlands,67,1994,"Huber Michael, 1994",32,31,32
+5,Sozialdemokratische Partei Deutschlands,68,1965,"Hörl Christina, 1965",61,60,61
+5,Sozialdemokratische Partei Deutschlands,69,1989,"Fickel Philip, 1989",37,36,37
+5,Sozialdemokratische Partei Deutschlands,70,1969,"Dr. Kraemer Heike, 1969",57,56,57
+5,Sozialdemokratische Partei Deutschlands,71,1982,"Heyder Konstantin, 1982",44,43,44
+5,Sozialdemokratische Partei Deutschlands,72,1985,"Pehle Louisa, 1985",41,40,41
+5,Sozialdemokratische Partei Deutschlands,73,1994,"Dr. Classe Franz, 1994",32,31,32
+5,Sozialdemokratische Partei Deutschlands,74,1967,"Sterzer Julia, 1967",59,58,59
+5,Sozialdemokratische Partei Deutschlands,75,1987,"Donauer Thomas, 1987",39,38,39
+5,Sozialdemokratische Partei Deutschlands,76,1988,"Blomberg Eva, 1988",38,37,38
+5,Sozialdemokratische Partei Deutschlands,77,1983,"Kaufmann Carsten, 1983",43,42,43
+5,Sozialdemokratische Partei Deutschlands,78,1981,"Mühlhäuser Anna, 1981",45,44,45
+5,Sozialdemokratische Partei Deutschlands,79,1979,"Odell Craig, 1979",47,46,47
+5,Sozialdemokratische Partei Deutschlands,80,1966,"Reitz Nina, 1966",60,59,60
+6,Ökologisch-Demokratische Partei,1,1976,"Ruff Tobias, 1976",50,49,50
+6,Ökologisch-Demokratische Partei,2,1970,"Sauerer Johann, 1970",56,55,56
+6,Ökologisch-Demokratische Partei,3,1953,"Dr. Quinten Doris, 1953",73,72,73
+6,Ökologisch-Demokratische Partei,4,1980,"Seyfarth Güneş, 1980",46,45,46
+6,Ökologisch-Demokratische Partei,5,1995,"Gschwendtner-Roth Claudia, 1995",31,30,31
+6,Ökologisch-Demokratische Partei,6,1982,"Heckel Elena, 1982",44,43,44
+6,Ökologisch-Demokratische Partei,7,1970,"Hofmeir Stefan, 1970",56,55,56
+6,Ökologisch-Demokratische Partei,8,1976,"Joas Nele, 1976",50,49,50
+6,Ökologisch-Demokratische Partei,9,1968,"Scholz-Polisky Anja, 1968",58,57,58
+6,Ökologisch-Demokratische Partei,10,1997,"Meister Jonas, 1997",29,28,29
+6,Ökologisch-Demokratische Partei,11,1954,"Müller Jürgen, 1954",72,71,72
+6,Ökologisch-Demokratische Partei,12,1986,"Patalong Hannah, 1986",40,39,40
+6,Ökologisch-Demokratische Partei,13,1972,"Bonertz Martina, 1972",54,53,54
+6,Ökologisch-Demokratische Partei,14,2005,"Mauermann Markus, 2005",21,20,21
+6,Ökologisch-Demokratische Partei,15,1965,"Hennecke Petra, 1965",61,60,61
+6,Ökologisch-Demokratische Partei,16,1962,"Jungwirth Wolfgang, 1962",64,63,64
+6,Ökologisch-Demokratische Partei,17,1970,"Kahl Veronika, 1970",56,55,56
+6,Ökologisch-Demokratische Partei,18,1955,"Grasberger Ulrich, 1955",71,70,71
+6,Ökologisch-Demokratische Partei,19,1976,"Mayer Ana, 1976",50,49,50
+6,Ökologisch-Demokratische Partei,20,1968,"Ziegler Klaus, 1968",58,57,58
+6,Ökologisch-Demokratische Partei,21,1992,"Sharif Samani Isabella, 1992",34,33,34
+6,Ökologisch-Demokratische Partei,22,1965,"Dr. Massonet Stefan, 1965",61,60,61
+6,Ökologisch-Demokratische Partei,23,1966,"Dr. Bloching Anke, 1966",60,59,60
+6,Ökologisch-Demokratische Partei,24,1955,"Fenzl Johann, 1955",71,70,71
+6,Ökologisch-Demokratische Partei,25,1976,"Önder Alpan, 1976",50,49,50
+6,Ökologisch-Demokratische Partei,26,1965,"Galler Marion, 1965",61,60,61
+6,Ökologisch-Demokratische Partei,27,1952,"Molnar Brigitte, 1952",74,73,74
+6,Ökologisch-Demokratische Partei,28,1968,"Speich Anselm, 1968",58,57,58
+6,Ökologisch-Demokratische Partei,29,1974,"Dr. Böhm Gwendolyn, 1974",52,51,52
+6,Ökologisch-Demokratische Partei,30,1970,"Meyer-Giesow Leo, 1970",56,55,56
+6,Ökologisch-Demokratische Partei,31,1977,"Schiemenz Katharina, 1977",49,48,49
+6,Ökologisch-Demokratische Partei,32,1958,"Penstetter Norbert, 1958",68,67,68
+6,Ökologisch-Demokratische Partei,33,1984,"Niegisch Barbara, 1984",42,41,42
+6,Ökologisch-Demokratische Partei,34,1963,"Ittameier Robert, 1963",63,62,63
+6,Ökologisch-Demokratische Partei,35,1954,"Miller Christine, 1954",72,71,72
+6,Ökologisch-Demokratische Partei,36,1981,"Zeller Michael, 1981",45,44,45
+6,Ökologisch-Demokratische Partei,37,1979,"Buchner Hanna, 1979",47,46,47
+6,Ökologisch-Demokratische Partei,38,1959,"Dr. Lausberg Conrad, 1959",67,66,67
+6,Ökologisch-Demokratische Partei,39,1964,"Wolge Petra, 1964",62,61,62
+6,Ökologisch-Demokratische Partei,40,2000,"Dantele Aaron, 2000",26,25,26
+6,Ökologisch-Demokratische Partei,41,1946,"Dr. Spannagl Christian, 1946",80,79,80
+6,Ökologisch-Demokratische Partei,42,1959,"Hamm-von Mosch Verena, 1959",67,66,67
+6,Ökologisch-Demokratische Partei,43,1965,"Dr. Meißner Andreas, 1965",61,60,61
+6,Ökologisch-Demokratische Partei,44,1965,"Müller Karin, 1965",61,60,61
+6,Ökologisch-Demokratische Partei,45,1967,"von Birgelen Klaus, 1967",59,58,59
+6,Ökologisch-Demokratische Partei,46,1954,"Schwesinger Monika, 1954",72,71,72
+6,Ökologisch-Demokratische Partei,47,1978,"Gölzner Steffen, 1978",48,47,48
+6,Ökologisch-Demokratische Partei,48,1997,"Tumminaro Nina, 1997",29,28,29
+6,Ökologisch-Demokratische Partei,49,1972,"Frauenknecht Michael, 1972",54,53,54
+6,Ökologisch-Demokratische Partei,50,1973,"Straninger Dalena, 1973",53,52,53
+6,Ökologisch-Demokratische Partei,51,1967,"Frischholz Johannes, 1967",59,58,59
+6,Ökologisch-Demokratische Partei,52,1973,"Wallenhauer Silke, 1973",53,52,53
+6,Ökologisch-Demokratische Partei,53,1961,"Dr. Seeger Thomas, 1961",65,64,65
+6,Ökologisch-Demokratische Partei,54,1966,"Krämer Eva, 1966",60,59,60
+6,Ökologisch-Demokratische Partei,55,1957,"Eberlein Gerhard, 1957",69,68,69
+6,Ökologisch-Demokratische Partei,56,1964,"Sauer Ingrid, 1964",62,61,62
+6,Ökologisch-Demokratische Partei,57,1972,"Lindemann Julia, 1972",54,53,54
+6,Ökologisch-Demokratische Partei,58,1957,"Sandweg Michael, 1957",69,68,69
+6,Ökologisch-Demokratische Partei,59,1959,"Luible-Gariboldi Angelika, 1959",67,66,67
+6,Ökologisch-Demokratische Partei,60,1952,"Dr. Dörfler Walter, 1952",74,73,74
+6,Ökologisch-Demokratische Partei,61,1951,"Sachsinger Sonja, 1951",75,74,75
+6,Ökologisch-Demokratische Partei,62,1998,"Schaffer Felix, 1998",28,27,28
+6,Ökologisch-Demokratische Partei,63,1968,"Weidner Petra, 1968",58,57,58
+6,Ökologisch-Demokratische Partei,64,1967,"Giglberger Stephan, 1967",59,58,59
+6,Ökologisch-Demokratische Partei,65,1964,"Vollmann Tinoco Ute, 1964",62,61,62
+6,Ökologisch-Demokratische Partei,66,1968,"Bader Hans, 1968",58,57,58
+6,Ökologisch-Demokratische Partei,67,1987,"Stegmüller Iulia, 1987",39,38,39
+6,Ökologisch-Demokratische Partei,68,1967,"Wittig Oliver, 1967",59,58,59
+6,Ökologisch-Demokratische Partei,69,1978,"Paffrath Simone, 1978",48,47,48
+6,Ökologisch-Demokratische Partei,70,1954,"Dr. Malkusch Frank-Ingo, 1954",72,71,72
+6,Ökologisch-Demokratische Partei,71,1969,"Mengele Karin, 1969",57,56,57
+6,Ökologisch-Demokratische Partei,72,1997,"Bartos Luca, 1997",29,28,29
+6,Ökologisch-Demokratische Partei,73,1941,"Dr. Buchner Klaus, 1941",85,84,85
+6,Ökologisch-Demokratische Partei,74,1984,"Beyersdorff Johannes, 1984",42,41,42
+6,Ökologisch-Demokratische Partei,75,1969,"Schibblack Birgit, 1969",57,56,57
+6,Ökologisch-Demokratische Partei,76,1948,"Spannagl Franziska, 1948",78,77,78
+6,Ökologisch-Demokratische Partei,77,1944,"Kilian Hans, 1944",82,81,82
+6,Ökologisch-Demokratische Partei,78,1974,"Wilhelmi Matthias, 1974",52,51,52
+6,Ökologisch-Demokratische Partei,79,1956,"Holmes Paul, 1956",70,69,70
+6,Ökologisch-Demokratische Partei,80,1964,"Dr. Stöhr Michael, 1964",62,61,62
+7,Freie Demokratische Partei,1,1971,"Dr. Hoffmann Jörg, 1971",55,54,55
+7,Freie Demokratische Partei,2,1983,"Föst-Reich Dagmar, 1983",43,42,43
+7,Freie Demokratische Partei,3,1978,"Roth Fritz, 1978",48,47,48
+7,Freie Demokratische Partei,4,1949,"Riekel Patricia, 1949",77,76,77
+7,Freie Demokratische Partei,5,1985,"Zschekel Martin, 1985",41,40,41
+7,Freie Demokratische Partei,6,1990,"Dorsel-Kulpe Albrecht, 1990",36,35,36
+7,Freie Demokratische Partei,7,1992,"Ahlfeld Anna, 1992",34,33,34
+7,Freie Demokratische Partei,8,1991,"Weitl Alexander, 1991",35,34,35
+7,Freie Demokratische Partei,9,1963,"Bachhuber Stephanie, 1963",63,62,63
+7,Freie Demokratische Partei,10,1992,"Meyer Felix, 1992",34,33,34
+7,Freie Demokratische Partei,11,1967,"Türker Mahmut, 1967",59,58,59
+7,Freie Demokratische Partei,12,1985,"Kuhagen Daniel, 1985",41,40,41
+7,Freie Demokratische Partei,13,1967,"Sieber Tim, 1967",59,58,59
+7,Freie Demokratische Partei,14,1959,"Mammone-Petrinec Ljiljana, 1959",67,66,67
+7,Freie Demokratische Partei,15,1973,"Kaiser Rene, 1973",53,52,53
+7,Freie Demokratische Partei,16,1987,"Göttche Stephanie, 1987",39,38,39
+7,Freie Demokratische Partei,17,1946,"Dr. Heubisch Wolfgang, 1946",80,79,80
+7,Freie Demokratische Partei,18,1975,"Dr. Ruoff Michael, 1975",51,50,51
+7,Freie Demokratische Partei,19,1986,"Fingerle Moritz, 1986",40,39,40
+7,Freie Demokratische Partei,20,1984,"Lengauer-Hettlage Marie-Beatrice, 1984",42,41,42
+7,Freie Demokratische Partei,21,1960,"Hohenadl Ruth, 1960",66,65,66
+7,Freie Demokratische Partei,22,1953,"Dr. Mattar Michael, 1953",73,72,73
+7,Freie Demokratische Partei,23,1988,"Bente Benedikt, 1988",38,37,38
+7,Freie Demokratische Partei,24,1982,"Edle von Oetinger-Fürer von Haimendorf Stephanie, 1982",44,43,44
+7,Freie Demokratische Partei,25,1936,"Markwort Helmut, 1936",90,89,90
+7,Freie Demokratische Partei,26,1992,"Reif Laura, 1992",34,33,34
+7,Freie Demokratische Partei,27,1964,"Schweitzer Isabelle, 1964",62,61,62
+7,Freie Demokratische Partei,28,1998,"Pitter Gina, 1998",28,27,28
+7,Freie Demokratische Partei,29,1986,"Steinbauer Sabrina, 1986",40,39,40
+7,Freie Demokratische Partei,30,1992,"Berends David, 1992",34,33,34
+7,Freie Demokratische Partei,31,1995,"Deutsch Leonard, 1995",31,30,31
+7,Freie Demokratische Partei,32,1944,"Braun Hildebrecht, 1944",82,81,82
+7,Freie Demokratische Partei,33,1971,"Sandt Julika, 1971",55,54,55
+7,Freie Demokratische Partei,34,1956,"Hohenadl Johann, 1956",70,69,70
+7,Freie Demokratische Partei,35,1975,"Primavera Elmar, 1975",51,50,51
+7,Freie Demokratische Partei,36,1970,"Rodenstock Benedikt, 1970",56,55,56
+7,Freie Demokratische Partei,37,1984,"Walter Katharina, 1984",42,41,42
+7,Freie Demokratische Partei,38,1957,"Ott Matthias, 1957",69,68,69
+7,Freie Demokratische Partei,39,1937,"Dr. von Lindeiner genannt von Wildau Klaus, 1937",89,88,89
+7,Freie Demokratische Partei,40,1989,"Schilling Irina, 1989",37,36,37
+7,Freie Demokratische Partei,41,1956,"Weltin Beate, 1956",70,69,70
+7,Freie Demokratische Partei,42,1994,"Westermann Maria-Valentina, 1994",32,31,32
+7,Freie Demokratische Partei,43,1968,"Lugani Ani-Ruth, 1968",58,57,58
+7,Freie Demokratische Partei,44,1964,"Goßel Sven, 1964",62,61,62
+7,Freie Demokratische Partei,45,1943,"Elzer Elke, 1943",83,82,83
+7,Freie Demokratische Partei,46,1995,"Dr. Hackemann Philip, genannt: Phil Hackemann 1995",31,30,31
+7,Freie Demokratische Partei,47,1979,"Dr. Seidl Melek, 1979",47,46,47
+7,Freie Demokratische Partei,48,1977,"Rzitki Fabienne, 1977",49,48,49
+7,Freie Demokratische Partei,49,1945,"Iffinger Monika, 1945",81,80,81
+7,Freie Demokratische Partei,50,1978,"Hahn Jonas, 1978",48,47,48
+7,Freie Demokratische Partei,51,1999,"Colsman Tim, 1999",27,26,27
+7,Freie Demokratische Partei,52,1973,"Schubert Dirk, 1973",53,52,53
+7,Freie Demokratische Partei,53,1996,"Jürß Jannik, 1996",30,29,30
+7,Freie Demokratische Partei,54,1967,"Schaarschmidt Folke, 1967",59,58,59
+7,Freie Demokratische Partei,55,1970,"Stauch Nilgün, 1970",56,55,56
+7,Freie Demokratische Partei,56,1963,"Zimmermann Peter, 1963",63,62,63
+7,Freie Demokratische Partei,57,1978,"Braun Otto, 1978",48,47,48
+7,Freie Demokratische Partei,58,1998,"Wiegand Maximilian, 1998",28,27,28
+7,Freie Demokratische Partei,59,2002,"Heinrich Joshua, 2002",24,23,24
+7,Freie Demokratische Partei,60,1972,"Dr. Gessner Karsten, 1972",54,53,54
+7,Freie Demokratische Partei,61,1962,"Dr. Maceiczyk Jens, 1962",64,63,64
+7,Freie Demokratische Partei,62,1992,"Lubos Aljoscha, 1992",34,33,34
+7,Freie Demokratische Partei,63,1975,"Böttger Fabian, 1975",51,50,51
+7,Freie Demokratische Partei,64,1953,"Dr. Tesarczyk Walter, 1953",73,72,73
+7,Freie Demokratische Partei,65,1966,"Dr. Kollmann-Hemmerich Marcella, 1966",60,59,60
+7,Freie Demokratische Partei,66,1959,"Dr. Labudek Bernhard, 1959",67,66,67
+7,Freie Demokratische Partei,67,1974,"Appenzeller Wolfgang, 1974",52,51,52
+7,Freie Demokratische Partei,68,1998,"Kretschmann Maximilian, 1998",28,27,28
+7,Freie Demokratische Partei,69,1967,"Stoßno Axel, 1967",59,58,59
+7,Freie Demokratische Partei,70,1967,"Berger Sebastian, 1967",59,58,59
+7,Freie Demokratische Partei,71,1981,"Dr. Jennißen Oliver, 1981",45,44,45
+7,Freie Demokratische Partei,72,1960,"Müller Frank, 1960",66,65,66
+7,Freie Demokratische Partei,73,2000,"Berkau Lucas, 2000",26,25,26
+7,Freie Demokratische Partei,74,1970,"Kiehne Jan, 1970",56,55,56
+7,Freie Demokratische Partei,75,1964,"Ostwald Moritz, 1964",62,61,62
+7,Freie Demokratische Partei,76,1992,"von Keller Florian, 1992",34,33,34
+7,Freie Demokratische Partei,77,1963,"Voigtländer Nikolaus, 1963",63,62,63
+7,Freie Demokratische Partei,78,2002,"Santos de Lima Carlos, 2002",24,23,24
+7,Freie Demokratische Partei,79,1960,"Nietzer Peter-Gerhard, 1960",66,65,66
+7,Freie Demokratische Partei,80,1997,"Schlicker Michael, 1997",29,28,29
+8,Die Linke,1,1970,"Horn Katharina, 1970",56,55,56
+8,Die Linke,2,1984,"Jagel Stefan, 1984",42,41,42
+8,Die Linke,3,1984,"Parente Liliana, 1984",42,41,42
+8,Die Linke,4,1988,"Schwarzenberger Christian, 1988",38,37,38
+8,Die Linke,5,1988,"Prölß Lara, 1988",38,37,38
+8,Die Linke,6,1999,"Haidary Arif, 1999",27,26,27
+8,Die Linke,7,2000,"Dermastia Michèle, 2000",26,25,26
+8,Die Linke,8,1977,"Aljukic Erwin, 1977",49,48,49
+8,Die Linke,9,1978,"Schirmer Simone, 1978",48,47,48
+8,Die Linke,10,1990,"König Johannes, 1990",36,35,36
+8,Die Linke,11,1986,"Fuchsloch Agnes, 1986",40,39,40
+8,Die Linke,12,1997,"Maugg Daniel, 1997",29,28,29
+8,Die Linke,13,1968,"Sönmez Vesile, 1968",58,57,58
+8,Die Linke,14,1991,"Briels David, 1991",35,34,35
+8,Die Linke,15,1993,"Wolf Lara-Antonia, 1993",33,32,33
+8,Die Linke,16,1996,"Diagne Alioun, 1996",30,29,30
+8,Die Linke,17,1985,"Dr. Riedl Karin, 1985",41,40,41
+8,Die Linke,18,1993,"Probst Simon, 1993",33,32,33
+8,Die Linke,19,2000,"Lichtenberg Franziska, 2000",26,25,26
+8,Die Linke,20,1989,"Morath Alexandra, 1989",37,36,37
+8,Die Linke,21,1989,"Yetis Merve, 1989",37,36,37
+8,Die Linke,22,1945,"Ischinger Karl, 1945",81,80,81
+8,Die Linke,23,1992,"Yagoubov Andrei, 1992",34,33,34
+8,Die Linke,24,1969,"Stickel Andrea, 1969",57,56,57
+8,Die Linke,25,1992,"Rapp Michael, 1992",34,33,34
+8,Die Linke,26,1950,"Schlumberger-Dogu Lilian, 1950",76,75,76
+8,Die Linke,27,1954,"Schuhmann Werner, 1954",72,71,72
+8,Die Linke,28,1983,"Pusch Susanne, 1983",43,42,43
+8,Die Linke,29,1991,"Imbesi Luciano, 1991",35,34,35
+8,Die Linke,30,1989,"Schüßel Jessica, 1989",37,36,37
+8,Die Linke,31,1957,"Helbing Martina, 1957",69,68,69
+8,Die Linke,32,1979,"Lindemann Katharina, 1979",47,46,47
+8,Die Linke,33,1996,"Pytlik Simon, 1996",30,29,30
+8,Die Linke,34,2002,"Bulat Melissa, 2002",24,23,24
+8,Die Linke,35,1990,"Hirschbeck Hans, 1990",36,35,36
+8,Die Linke,36,1995,"Kramer Andrea, 1995",31,30,31
+8,Die Linke,37,1947,"Fries Dagmar, 1947",79,78,79
+8,Die Linke,38,1956,"Füllgraf Helene, 1956",70,69,70
+8,Die Linke,39,2002,"Runge Jan, 2002",24,23,24
+8,Die Linke,40,1989,"Wittmann Martin, 1989",37,36,37
+8,Die Linke,41,1960,"Dietweger Marina, 1960",66,65,66
+8,Die Linke,42,1978,"Heinze Philipp, 1978",48,47,48
+8,Die Linke,43,1996,"Poettinger Lisa, 1996",30,29,30
+8,Die Linke,44,1961,"Krense Tino, 1961",65,64,65
+8,Die Linke,45,1965,"Greif Ingrid, 1965",61,60,61
+8,Die Linke,46,1951,"Knauß Rudi, 1951",75,74,75
+8,Die Linke,47,1956,"Huber Daniela, 1956",70,69,70
+8,Die Linke,48,1958,"Rehberg Frank, 1958",68,67,68
+8,Die Linke,49,1996,"Veit Annalena, 1996",30,29,30
+8,Die Linke,50,1991,"Hertler Stefan, 1991",35,34,35
+8,Die Linke,51,1981,"Önder Tünay, 1981",45,44,45
+8,Die Linke,52,1986,"Stadler Florian, 1986",40,39,40
+8,Die Linke,53,1994,"Kuhne Xenia, 1994",32,31,32
+8,Die Linke,54,1970,"Schaich Tilman, 1970",56,55,56
+8,Die Linke,55,1992,"Heymann Katharina, 1992",34,33,34
+8,Die Linke,56,1997,"Schreiner Alexander, 1997",29,28,29
+8,Die Linke,57,1992,"Strack Olga, 1992",34,33,34
+8,Die Linke,58,1954,"Huber-Thurnbauer Peter, 1954",72,71,72
+8,Die Linke,59,1956,"Nickling Dorothea, 1956",70,69,70
+8,Die Linke,60,1963,"Parzinger Dominik, 1963",63,62,63
+8,Die Linke,61,1993,"Brose Lara, 1993",33,32,33
+8,Die Linke,62,1982,"Windisch Win, 1982",44,43,44
+8,Die Linke,63,1955,"Fingert Annemarie, 1955",71,70,71
+8,Die Linke,64,1975,"Barakat Alain, 1975",51,50,51
+8,Die Linke,65,1985,"Richter Julia, 1985",41,40,41
+8,Die Linke,66,1993,"Griegel Sebastian, 1993",33,32,33
+8,Die Linke,67,1982,"Schultze Siri, 1982",44,43,44
+8,Die Linke,68,2001,"Loch Lukas, 2001",25,24,25
+8,Die Linke,69,1956,"Gebhardt-Seele Katharina, 1956",70,69,70
+8,Die Linke,70,1949,"Dr. Pingel Clemens, 1949",77,76,77
+8,Die Linke,71,1962,"Hahn Elke, 1962",64,63,64
+8,Die Linke,72,1989,"Braunert Angelo, 1989",37,36,37
+8,Die Linke,73,1991,"Sterr Angela, 1991",35,34,35
+8,Die Linke,74,1962,"Werner Markus, 1962",64,63,64
+8,Die Linke,75,1952,"Mittermaier-Mühldorfer Rosa, 1952",74,73,74
+8,Die Linke,76,1965,"Pürzel Harald, 1965",61,60,61
+8,Die Linke,77,1973,"Haan Stephanie, 1973",53,52,53
+8,Die Linke,78,1971,"Zschiesche Roger, 1971",55,54,55
+8,Die Linke,79,2000,"Sailer Julia, 2000",26,25,26
+8,Die Linke,80,1995,"Lohbauer Bianca, 1995",31,30,31
+9,Volt Deutschland,1,1992,"Sproll Felix, 1992",34,33,34
+9,Volt Deutschland,2,1987,"Bachner Carina, 1987",39,38,39
+9,Volt Deutschland,3,1989,"von Stosch Michael, 1989",37,36,37
+9,Volt Deutschland,4,1995,"Lang Alexandra, 1995",31,30,31
+9,Volt Deutschland,5,1990,"Eisenmann Philipp, 1990",36,35,36
+9,Volt Deutschland,6,1989,"Dr. Brinck Katharina, 1989",37,36,37
+9,Volt Deutschland,7,1966,"Eckert Andreas, 1966",60,59,60
+9,Volt Deutschland,8,1987,"van Oirschot Emmie, 1987",39,38,39
+9,Volt Deutschland,9,1962,"Dr. Lehnerer Michael, 1962",64,63,64
+9,Volt Deutschland,10,1992,"Folkers Ingeborg, 1992",34,33,34
+9,Volt Deutschland,11,1982,"Ortiz Barranco Javier, 1982",44,43,44
+9,Volt Deutschland,12,1977,"Kestler-Zenz Nancy, 1977",49,48,49
+9,Volt Deutschland,13,1980,"Dr. Homann Christian, 1980",46,45,46
+9,Volt Deutschland,14,1998,"Raabe Maria, 1998",28,27,28
+9,Volt Deutschland,15,1986,"Dr. Hastreiter Simon, 1986",40,39,40
+9,Volt Deutschland,16,1991,"Wilmersdörffer Ronnit, 1991",35,34,35
+9,Volt Deutschland,17,1986,"Heumann Marco, 1986",40,39,40
+9,Volt Deutschland,18,1999,"Wild Tanja, 1999",27,26,27
+9,Volt Deutschland,19,1998,"Schöne Luis, 1998",28,27,28
+9,Volt Deutschland,20,1989,"Moser Silke, 1989",37,36,37
+9,Volt Deutschland,21,1995,"Schön Yannick, 1995",31,30,31
+9,Volt Deutschland,22,1986,"Kinauer Andrea, 1986",40,39,40
+9,Volt Deutschland,23,1960,"Mersch Matthias, 1960",66,65,66
+9,Volt Deutschland,24,1993,"Rief Vanessa, 1993",33,32,33
+9,Volt Deutschland,25,1978,"Backhaus Arne, 1978",48,47,48
+9,Volt Deutschland,26,1994,"Geilhardt Greta, 1994",32,31,32
+9,Volt Deutschland,27,1978,"Ferraro Massimo, 1978",48,47,48
+9,Volt Deutschland,28,1990,"Stollmann Charlotte, 1990",36,35,36
+9,Volt Deutschland,29,1969,"Fellmer Jürgen, 1969",57,56,57
+9,Volt Deutschland,30,1998,"Makarov Christine, 1998",28,27,28
+9,Volt Deutschland,31,2007,"Prößdorf Kolya, 2007",19,18,19
+9,Volt Deutschland,32,1991,"Coco Martina, 1991",35,34,35
+9,Volt Deutschland,33,2001,"Duart Berghofer Nicolas, 2001",25,24,25
+9,Volt Deutschland,34,1954,"Elsässer Brigitte, 1954",72,71,72
+9,Volt Deutschland,35,1970,"Mack Adam, 1970",56,55,56
+9,Volt Deutschland,36,1992,"Saile Franziska, 1992",34,33,34
+9,Volt Deutschland,37,1996,"Richter Andreas, 1996",30,29,30
+9,Volt Deutschland,38,1986,"Dr. Peter Alina, 1986",40,39,40
+9,Volt Deutschland,39,2004,"Dietzel Karl, 2004",22,21,22
+9,Volt Deutschland,40,1990,"Schock Sira, 1990",36,35,36
+9,Volt Deutschland,41,1991,"Spanner Patrick, 1991",35,34,35
+9,Volt Deutschland,42,1973,"Gundlach Julia, 1973",53,52,53
+9,Volt Deutschland,43,1998,"Schäfer Valentin, 1998",28,27,28
+9,Volt Deutschland,44,1993,"Lüdecke Kristin, 1993",33,32,33
+9,Volt Deutschland,45,1978,"Heidegger Florian, 1978",48,47,48
+9,Volt Deutschland,46,1959,"Lutz Gisela, 1959",67,66,67
+9,Volt Deutschland,47,2006,"Dänzer-Vanotti Joshua, 2006",20,19,20
+9,Volt Deutschland,48,1989,"Dr. Grünke Paul, 1989",37,36,37
+9,Volt Deutschland,49,2008,"Bradfisch Jonas, 2008",18,17,18
+9,Volt Deutschland,50,1993,"Hegenbart Maximilian, 1993",33,32,33
+9,Volt Deutschland,51,1963,"Tzanis Georgios, 1963",63,62,63
+9,Volt Deutschland,52,1991,"Gallersdörfer Scholz Felix, 1991",35,34,35
+9,Volt Deutschland,53,1978,"Heimbeck Hermann, 1978",48,47,48
+9,Volt Deutschland,54,1973,"Bednarz Christian, 1973",53,52,53
+9,Volt Deutschland,55,1996,"Diekkamp Nico, 1996",30,29,30
+9,Volt Deutschland,56,1975,"Kaußen Markus, 1975",51,50,51
+9,Volt Deutschland,57,1989,"Arndt Stefan, 1989",37,36,37
+9,Volt Deutschland,58,1983,"Weifenbach Roman, 1983",43,42,43
+9,Volt Deutschland,59,1979,"Scharf Peter, 1979",47,46,47
+9,Volt Deutschland,60,1985,"Höckelmann Sascha, 1985",41,40,41
+9,Volt Deutschland,61,1997,"Novruzov Riyad, 1997",29,28,29
+9,Volt Deutschland,62,1942,"Bürkle Wilfried, 1942",84,83,84
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",1,1979,"Burneleit Marie, 1979",47,46,47
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",2,1993,"Schinnerl Klara, 1993",33,32,33
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",3,1975,"Hinkelbein Barbara, 1975",51,50,51
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",4,1992,"Just Liliane, 1992",34,33,34
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",5,1994,"Wieland Markus, 1994",32,31,32
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",6,1974,"Tirone Giorgio, 1974",52,51,52
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",7,1985,"Militzer Roy, 1985",41,40,41
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",8,1981,"Bauer Anna, 1981",45,44,45
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",9,1972,"Vierkant Götz, 1972",54,53,54
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",10,1987,"Yayla Murat, 1987",39,38,39
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",11,1980,"Skerlec Oliver-Steve, 1980",46,45,46
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",12,1992,"Löchel Jana, 1992",34,33,34
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",13,1993,"Cornelius Joshua, 1993",33,32,33
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",14,1986,"Wenner Karima, 1986",40,39,40
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",15,1967,"Bittner Daniel, 1967",59,58,59
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",16,1984,"Mebes Anja, 1984",42,41,42
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",17,1987,"Jänsch David, 1987",39,38,39
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",18,1974,"Drabinski Philipp, 1974",52,51,52
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",19,2002,"Hoffmann Vanessa, 2002",24,23,24
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",20,1988,"Trapp Samuel, 1988",38,37,38
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",21,1984,"Wingerter Benjamin, 1984",42,41,42
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",22,1965,"Fuellhaas Detlef, 1965",61,60,61
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",23,1959,"Dr. Reitmeir Peter, 1959",67,66,67
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",24,1973,"Alfaro Hornung Rafael, 1973",53,52,53
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",25,1982,"Konz Stefan, 1982",44,43,44
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",26,1980,"Weiss Fabian, 1980",46,45,46
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",27,1967,"Schröder Matthias, 1967",59,58,59
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",28,1974,"Teßmann Heiko, 1974",52,51,52
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",29,1986,"Sturmes Jerome, 1986",40,39,40
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",30,1979,"Scheiblich Carsten, 1979",47,46,47
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",31,1988,"Hirthammer Jakob, 1988",38,37,38
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",32,1974,"Bobrich-Draxler Nicol, 1974",52,51,52
+11,Wähler*inneninitiative Rosa Liste München e.V.,1,1967,"Müller Bernd, 1967",59,58,59
+11,Wähler*inneninitiative Rosa Liste München e.V.,2,1972,"Schüttler Patricia, 1972",54,53,54
+11,Wähler*inneninitiative Rosa Liste München e.V.,3,1996,"Rönitz Jule, 1996",30,29,30
+11,Wähler*inneninitiative Rosa Liste München e.V.,4,1955,"Berndt Sabrina, 1955",71,70,71
+11,Wähler*inneninitiative Rosa Liste München e.V.,5,1966,"Klose Andreas, 1966",60,59,60
+11,Wähler*inneninitiative Rosa Liste München e.V.,6,1959,"Scheel Wolfgang, 1959",67,66,67
+11,Wähler*inneninitiative Rosa Liste München e.V.,7,1991,"Lany Verena, 1991",35,34,35
+11,Wähler*inneninitiative Rosa Liste München e.V.,8,1954,"Gescher Harald, 1954",72,71,72
+11,Wähler*inneninitiative Rosa Liste München e.V.,9,1961,"Gerlach Susanne, genannt: Stephanie Gerlach 1961",65,64,65
+11,Wähler*inneninitiative Rosa Liste München e.V.,10,1972,"Kluge Alexander, 1972",54,53,54
+11,Wähler*inneninitiative Rosa Liste München e.V.,11,1964,"Hölczl Marion, 1964",62,61,62
+11,Wähler*inneninitiative Rosa Liste München e.V.,12,1981,"Dr. Kundrath Kai, 1981",45,44,45
+11,Wähler*inneninitiative Rosa Liste München e.V.,13,1975,"Dr. Kohlhuber Martina, 1975",51,50,51
+11,Wähler*inneninitiative Rosa Liste München e.V.,14,1972,"Breyer Conrad, 1972",54,53,54
+11,Wähler*inneninitiative Rosa Liste München e.V.,15,2000,"Keramati Elias, 2000",26,25,26
+11,Wähler*inneninitiative Rosa Liste München e.V.,16,1950,"Ambacher Hans-Peter, genannt: Miss Piggy 1950",76,75,76
+11,Wähler*inneninitiative Rosa Liste München e.V.,17,1930,"Dr. Pagenstecher Lising, 1930",96,95,96
+11,Wähler*inneninitiative Rosa Liste München e.V.,18,1958,"Knoll Albert, 1958",68,67,68
+11,Wähler*inneninitiative Rosa Liste München e.V.,19,1955,"Stenzel Barbara, 1955",71,70,71
+11,Wähler*inneninitiative Rosa Liste München e.V.,20,1964,"Knoll Christopher, 1964",62,61,62
+11,Wähler*inneninitiative Rosa Liste München e.V.,21,1974,"Dr. von Tiedemann Sibylle, 1974",52,51,52
+11,Wähler*inneninitiative Rosa Liste München e.V.,22,1968,"Langenbuch Sven, 1968",58,57,58
+11,Wähler*inneninitiative Rosa Liste München e.V.,23,1956,"Primas Monika, 1956",70,69,70
+11,Wähler*inneninitiative Rosa Liste München e.V.,24,1978,"Wittig Markus, 1978",48,47,48
+11,Wähler*inneninitiative Rosa Liste München e.V.,25,1941,"Lettenbauer Renate, 1941",85,84,85
+11,Wähler*inneninitiative Rosa Liste München e.V.,26,1980,"Dyrna Michael, 1980",46,45,46
+11,Wähler*inneninitiative Rosa Liste München e.V.,27,1974,"Höstermann-Schüttler Sandra, 1974",52,51,52
+11,Wähler*inneninitiative Rosa Liste München e.V.,28,1967,"Ratledge James, 1967",59,58,59
+11,Wähler*inneninitiative Rosa Liste München e.V.,29,1962,"Kalus Susanne, 1962",64,63,64
+11,Wähler*inneninitiative Rosa Liste München e.V.,30,1973,"Zuber Frank, 1973",53,52,53
+11,Wähler*inneninitiative Rosa Liste München e.V.,31,1969,"Anzinger Regine, 1969",57,56,57
+11,Wähler*inneninitiative Rosa Liste München e.V.,32,1947,"Müller Albrecht, 1947",79,78,79
+11,Wähler*inneninitiative Rosa Liste München e.V.,33,1956,"Gammenthaler Berta, 1956",70,69,70
+11,Wähler*inneninitiative Rosa Liste München e.V.,34,1993,"Langbein Jonas, 1993",33,32,33
+11,Wähler*inneninitiative Rosa Liste München e.V.,35,1968,"Leib Stefanie, 1968",58,57,58
+11,Wähler*inneninitiative Rosa Liste München e.V.,36,1989,"Gufler Philipp, 1989",37,36,37
+11,Wähler*inneninitiative Rosa Liste München e.V.,37,1971,"Mödl Elisabeth, 1971",55,54,55
+11,Wähler*inneninitiative Rosa Liste München e.V.,38,1978,"Hoefener Henryk, 1978",48,47,48
+11,Wähler*inneninitiative Rosa Liste München e.V.,39,1956,"Müller Birgit, 1956",70,69,70
+11,Wähler*inneninitiative Rosa Liste München e.V.,40,1956,"Ramsberger Siegfried, 1956",70,69,70
+11,Wähler*inneninitiative Rosa Liste München e.V.,41,1961,"Urbitzek Silvana, 1961",65,64,65
+11,Wähler*inneninitiative Rosa Liste München e.V.,42,1968,"Hermann Alexander, 1968",58,57,58
+11,Wähler*inneninitiative Rosa Liste München e.V.,43,1997,"Gramsch Monique, 1997",29,28,29
+11,Wähler*inneninitiative Rosa Liste München e.V.,44,1957,"Hastreiter Andreas, 1957",69,68,69
+11,Wähler*inneninitiative Rosa Liste München e.V.,45,1963,"Pfeffer Ruth, 1963",63,62,63
+11,Wähler*inneninitiative Rosa Liste München e.V.,46,1977,"Langenbuch David, 1977",49,48,49
+11,Wähler*inneninitiative Rosa Liste München e.V.,47,1957,"Dr. Uecker Karin, 1957",69,68,69
+11,Wähler*inneninitiative Rosa Liste München e.V.,48,1957,"Weiß Stephan, 1957",69,68,69
+11,Wähler*inneninitiative Rosa Liste München e.V.,49,1956,"Hagenberg Uwe, 1956",70,69,70
+11,Wähler*inneninitiative Rosa Liste München e.V.,50,1969,"Dr. Schlögl Daniel, 1969",57,56,57
+11,Wähler*inneninitiative Rosa Liste München e.V.,51,1965,"Dr. Kontarsky Matthias, 1965",61,60,61
+11,Wähler*inneninitiative Rosa Liste München e.V.,52,1962,"Castro Lopes Carlos, 1962",64,63,64
+11,Wähler*inneninitiative Rosa Liste München e.V.,53,1966,"Hartl Helmut, 1966",60,59,60
+11,Wähler*inneninitiative Rosa Liste München e.V.,54,1950,"Schön Hansmartin, 1950",76,75,76
+11,Wähler*inneninitiative Rosa Liste München e.V.,55,1955,"Rödeler Horst, 1955",71,70,71
+11,Wähler*inneninitiative Rosa Liste München e.V.,56,1960,"Heidenreich Klaus-Dieter, 1960",66,65,66
+11,Wähler*inneninitiative Rosa Liste München e.V.,57,1975,"Grodau Christian, 1975",51,50,51
+11,Wähler*inneninitiative Rosa Liste München e.V.,58,1961,"Modigell Frank, 1961",65,64,65
+11,Wähler*inneninitiative Rosa Liste München e.V.,59,1961,"Höfer Frank-Michael, 1961",65,64,65
+11,Wähler*inneninitiative Rosa Liste München e.V.,60,1971,"Czeschka Stephan, 1971",55,54,55
+11,Wähler*inneninitiative Rosa Liste München e.V.,61,1961,"Niederbühl Thomas, 1961",65,64,65
+12,München-Liste,1,1961,"Höpner Dirk, 1961",65,64,65
+12,München-Liste,2,1968,"Bauer Maximilian, 1968",58,57,58
+12,München-Liste,3,1953,"Frenzel Christine, 1953",73,72,73
+12,München-Liste,4,1956,"Dr. Krupski Gisela, 1956",70,69,70
+12,München-Liste,5,1968,"Romey Susanne, 1968",58,57,58
+12,München-Liste,6,1998,"Dönmez Önder-Vedat, 1998",28,27,28
+12,München-Liste,7,1959,"Neumer Wolfgang, 1959",67,66,67
+12,München-Liste,8,1957,"Kaiser-Kowalew Claudia, 1957",69,68,69
+12,München-Liste,9,1956,"Bürger Stefan, 1956",70,69,70
+12,München-Liste,10,2005,"Höchendorfer Johannes, 2005",21,20,21
+12,München-Liste,11,1965,"Braun Sabine, 1965",61,60,61
+12,München-Liste,12,1941,"Graeter Michael, 1941",85,84,85
+12,München-Liste,13,1961,"Schön Herbert, genannt: Hege Wiedebusch 1961",65,64,65
+12,München-Liste,14,1966,"Dorsch Andreas, 1966",60,59,60
+12,München-Liste,15,1952,"Grundler Vera, 1952",74,73,74
+12,München-Liste,16,1968,"Bedrich Heike, 1968",58,57,58
+12,München-Liste,17,1962,"Czöppan Thomas, 1962",64,63,64
+12,München-Liste,18,1944,"Fett Elke, 1944",82,81,82
+12,München-Liste,19,1954,"Flammensbeck Herbert, 1954",72,71,72
+12,München-Liste,20,1960,"Blick Monika, 1960",66,65,66
+12,München-Liste,21,1963,"Dr. Richter Thomas, 1963",63,62,63
+12,München-Liste,22,1963,"Mühlhölzl Claudia, 1963",63,62,63
+12,München-Liste,23,1941,"Dr. Heldmann Walter, 1941",85,84,85
+12,München-Liste,24,1965,"Dr. Bruckmeier Andreas, 1965",61,60,61
+12,München-Liste,25,1964,"Stellmach Wolfgang, 1964",62,61,62
+12,München-Liste,26,1976,"Pagnin Marco, 1976",50,49,50
+12,München-Liste,27,1951,"Naggl Monika, 1951",75,74,75
+12,München-Liste,28,1955,"Bumes Konrad, 1955",71,70,71
+12,München-Liste,29,1963,"Augustin Franz, 1963",63,62,63
+12,München-Liste,30,1971,"Haak Kathrin, 1971",55,54,55
+12,München-Liste,31,1973,"Vogel Anton, 1973",53,52,53
+12,München-Liste,32,1954,"Breu Herbert, 1954",72,71,72
+12,München-Liste,33,1959,"Frank Christian, 1959",67,66,67
+12,München-Liste,34,1964,"Grünbeck Peter, 1964",62,61,62
+12,München-Liste,35,1977,"Weigelt Sascha, 1977",49,48,49
+12,München-Liste,36,1959,"Enhuber Dieter, 1959",67,66,67
+12,München-Liste,37,1962,"Fischer Robert, 1962",64,63,64
+12,München-Liste,38,1971,"Jilg Boris, 1971",55,54,55
+12,München-Liste,39,1964,"Eidenschenck Christian, 1964",62,61,62
+12,München-Liste,40,1979,"Scheyhing Stephan, 1979",47,46,47
+12,München-Liste,41,2001,"Regler Isabella, 2001",25,24,25
+12,München-Liste,42,1969,"Rueff-Stickelbrucks Elke, 1969",57,56,57
+12,München-Liste,43,1999,"Beulker Tom, 1999",27,26,27
+12,München-Liste,44,1956,"Gänslmayer Gabriele, 1956",70,69,70
+12,München-Liste,45,1968,"Denk Barbara, 1968",58,57,58
+12,München-Liste,46,1959,"Lang Charlotte, 1959",67,66,67
+12,München-Liste,47,1947,"Frenzel Peter, 1947",79,78,79
+12,München-Liste,48,1968,"Steger Angela, 1968",58,57,58
+12,München-Liste,49,1953,"Große Irene, 1953",73,72,73
+12,München-Liste,50,1956,"Bacher Adolf, 1956",70,69,70
+12,München-Liste,51,1939,"Romey Johanna, 1939",87,86,87
+12,München-Liste,52,1948,"Nitter Roland, 1948",78,77,78
+12,München-Liste,53,1962,"Pfaffenberger Annette, 1962",64,63,64
+12,München-Liste,54,1966,"Schieferdecker Inis, 1966",60,59,60
+12,München-Liste,55,1956,"Schömann Bernhard, 1956",70,69,70
+12,München-Liste,56,1960,"Dr. Miller Monika, 1960",66,65,66
+12,München-Liste,57,1960,"Lechel Helga, 1960",66,65,66
+12,München-Liste,58,1950,"Regenfelder Marina, 1950",76,75,76
+12,München-Liste,59,1943,"Schaner Alma, 1943",83,82,83
+12,München-Liste,60,1986,"Dr. Zupaniec Milena, 1986",40,39,40
+12,München-Liste,61,1942,"Aumüller Renate, 1942",84,83,84
+12,München-Liste,62,1967,"Eidenschenck Sabine, 1967",59,58,59
+12,München-Liste,63,1972,"Trapp Harald, 1972",54,53,54
+12,München-Liste,64,1954,"Groh Roswitha, 1954",72,71,72
+12,München-Liste,65,2003,"Storch Sophie, 2003",23,22,23
+12,München-Liste,66,1967,"Steger Jochen, 1967",59,58,59
+12,München-Liste,67,1982,"Gál Klára, 1982",44,43,44
+12,München-Liste,68,1952,"Lohner Josef, 1952",74,73,74
+12,München-Liste,69,1938,"Peter Irmengard, 1938",88,87,88
+12,München-Liste,70,1959,"Lechel Günter, 1959",67,66,67
+12,München-Liste,71,1968,"Graf Robert, 1968",58,57,58
+12,München-Liste,72,1964,"Dr. Gutzer Ulrich, 1964",62,61,62
+12,München-Liste,73,1973,"Weise Falk, 1973",53,52,53
+12,München-Liste,74,1948,"Schmidt Monika, 1948",78,77,78
+12,München-Liste,75,1963,"Bürger Karin, 1963",63,62,63
+12,München-Liste,76,1966,"Müller Romana, 1966",60,59,60
+12,München-Liste,77,1958,"Tschirschwitz Klaus, 1958",68,67,68
+12,München-Liste,78,1964,"Fall Ina, 1964",62,61,62
+12,München-Liste,79,1955,"Harbach Rosa, 1955",71,70,71
+12,München-Liste,80,1968,"Gronegger Irene, 1968",58,57,58
+13,Bayernpartei,1,1979,"Progl Richard, 1979",47,46,47
+13,Bayernpartei,2,1978,"Gebhard Julia, 1978",48,47,48
+13,Bayernpartei,3,1996,"Siegle Michael, 1996",30,29,30
+13,Bayernpartei,4,1952,"Schmidbauer Mario, 1952",74,73,74
+13,Bayernpartei,5,1971,"Toff Mario, 1971",55,54,55
+13,Bayernpartei,6,1947,"Caim Eva, 1947",79,78,79
+13,Bayernpartei,7,2002,"Rappl Andreas, 2002",24,23,24
+13,Bayernpartei,8,1971,"Dr. Schwarz Caroline, 1971",55,54,55
+13,Bayernpartei,9,1963,"Schmid Wolfgang, 1963",63,62,63
+13,Bayernpartei,10,1946,"Heller Elke, 1946",80,79,80
+13,Bayernpartei,11,1941,"Baumann Hannes, 1941",85,84,85
+13,Bayernpartei,12,1972,"Tang Denis, 1972",54,53,54
+13,Bayernpartei,13,1993,"Gafus Mario, 1993",33,32,33
+13,Bayernpartei,14,1982,"Wächter Katharina, 1982",44,43,44
+13,Bayernpartei,15,1956,"Dorn Hubert, 1956",70,69,70
+13,Bayernpartei,16,1970,"Progl Martin, 1970",56,55,56
+13,Bayernpartei,17,1966,"Zollbrecht Theresia, 1966",60,59,60
+13,Bayernpartei,18,1966,"Weiß Georg, 1966",60,59,60
+13,Bayernpartei,19,1995,"Weinzierl Korbinian, 1995",31,30,31
+13,Bayernpartei,20,1973,"Wächter Andre, 1973",53,52,53
+13,Bayernpartei,21,1987,"Schuberth Daniel, 1987",39,38,39
+13,Bayernpartei,22,1973,"Schmidt Andreas, 1973",53,52,53
+13,Bayernpartei,23,1957,"Schaffarczyk Gerhard, 1957",69,68,69
+13,Bayernpartei,24,2004,"Progl Alexandra, 2004",22,21,22
+13,Bayernpartei,25,1985,"Neumann Bernhard, 1985",41,40,41
+13,Bayernpartei,26,1947,"Neumaier Anton, 1947",79,78,79
+13,Bayernpartei,27,1961,"Münzinger Horst, 1961",65,64,65
+13,Bayernpartei,28,1979,"Müller Alexander, 1979",47,46,47
+13,Bayernpartei,29,1973,"Dr. Merkle Michael, 1973",53,52,53
+13,Bayernpartei,30,1980,"Karthe Thomas, 1980",46,45,46
+13,Bayernpartei,31,1995,"Langenecker Maximilian, 1995",31,30,31
+13,Bayernpartei,32,1982,"Hilger Christoph, 1982",44,43,44
+13,Bayernpartei,33,1984,"Fröse Peter, 1984",42,41,42
+14,Bündnis Kultur,1,1971,"Schäfer Kathrin, 1971",55,54,55
+14,Bündnis Kultur,2,1967,"Pfau Christiane, 1967",59,58,59
+14,Bündnis Kultur,3,1997,"Molnar Viktoria, 1997",29,28,29
+14,Bündnis Kultur,4,1977,"Voß Daniela, 1977",49,48,49
+14,Bündnis Kultur,5,1961,"Lechner Thomas, 1961",65,64,65
+14,Bündnis Kultur,6,1985,"Seger Achim, 1985",41,40,41
+14,Bündnis Kultur,7,1947,"Bachmaier Josef, 1947",79,78,79
+14,Bündnis Kultur,8,1966,"Lachenmann Julia, 1966",60,59,60
+14,Bündnis Kultur,9,1962,"Esch Kirsten, 1962",64,63,64
+14,Bündnis Kultur,10,1963,"Zapf Josef, 1963",63,62,63
+14,Bündnis Kultur,11,1960,"Derlath Volker, 1960",66,65,66
+14,Bündnis Kultur,12,1971,"Bathelt Eckehard, 1971",55,54,55
+14,Bündnis Kultur,13,1946,"Storms Walter, 1946",80,79,80
+14,Bündnis Kultur,14,1967,"Stammen Silvia, 1967",59,58,59
+14,Bündnis Kultur,15,1974,"Thiele Maria-Theresia, 1974",52,51,52
+14,Bündnis Kultur,16,1947,"Huller Guido, 1947",79,78,79
+14,Bündnis Kultur,17,1971,"Schnurer Christian, 1971",55,54,55
+14,Bündnis Kultur,18,1981,"Galli-Jescheck Babette, 1981",45,44,45
+14,Bündnis Kultur,19,1970,"Sternagel Johannes, 1970",56,55,56
+14,Bündnis Kultur,20,1966,"Schulte-Aladağ Simone, 1966",60,59,60
+14,Bündnis Kultur,21,2007,"Scheibl Alma, 2007",19,18,19
+14,Bündnis Kultur,22,1968,"Weber Tobias, 1968",58,57,58
+14,Bündnis Kultur,23,1972,"Bergmann Tim, 1972",54,53,54
+14,Bündnis Kultur,24,1955,"Götz Joachim, 1955",71,70,71
+14,Bündnis Kultur,25,1969,"Karb Sabine, 1969",57,56,57
+14,Bündnis Kultur,26,1977,"von Poser und Groß-Naedlitz Stefanie, 1977",49,48,49
+14,Bündnis Kultur,27,1967,"Rosner Stefanie, 1967",59,58,59
+14,Bündnis Kultur,28,1949,"Lorenz Gabriele, 1949",77,76,77
+14,Bündnis Kultur,29,1946,"Reitter-Welter Barbara, 1946",80,79,80
+14,Bündnis Kultur,30,1977,"Unger Sybille, 1977",49,48,49
+14,Bündnis Kultur,31,1957,"Geiersberger Ruth, 1957",69,68,69
+14,Bündnis Kultur,32,1942,"Dr. Peter Wolf-Dieter, 1942",84,83,84
+14,Bündnis Kultur,33,1964,"Hornstein Lucia, 1964",62,61,62
+14,Bündnis Kultur,34,1969,"Huber Judith, 1969",57,56,57
+14,Bündnis Kultur,35,1951,"Heuberger-Behr Constanze, 1951",75,74,75
+14,Bündnis Kultur,36,1969,"Wohlfarth Berit, 1969",57,56,57
+14,Bündnis Kultur,37,1972,"Frey Christian, 1972",54,53,54
+14,Bündnis Kultur,38,1961,"Schnitzer Eva, 1961",65,64,65
+14,Bündnis Kultur,39,1991,"Hartmann Andreas, 1991",35,34,35
+14,Bündnis Kultur,40,1958,"Leopolder Ferdinand, 1958",68,67,68
+14,Bündnis Kultur,41,1964,"Tutschka Irene, 1964",62,61,62
+14,Bündnis Kultur,42,1959,"Benker Daniela, 1959",67,66,67
+14,Bündnis Kultur,43,1960,"Alber Margarita, 1960",66,65,66
+14,Bündnis Kultur,44,1947,"Manz-Lohmeyer Monika, 1947",79,78,79
+14,Bündnis Kultur,45,1963,"Funk Andrea, 1963",63,62,63
+14,Bündnis Kultur,46,1958,"Purucker Michael, 1958",68,67,68
+14,Bündnis Kultur,47,1961,"Knauer Andre, 1961",65,64,65
+14,Bündnis Kultur,48,1942,"Bildstein Kurt, 1942",84,83,84
+14,Bündnis Kultur,49,1974,"Bohnet Sylvie, 1974",52,51,52
+14,Bündnis Kultur,50,1965,"Groß Renate, 1965",61,60,61
+14,Bündnis Kultur,51,1963,"Brembeck Reinhard, 1963",63,62,63
+14,Bündnis Kultur,52,1970,"Schwebel Natalie, 1970",56,55,56
+14,Bündnis Kultur,53,1951,"Louvion Bernard, 1951",75,74,75
+14,Bündnis Kultur,54,1968,"Smajlović Armin, 1968",58,57,58
+14,Bündnis Kultur,55,1958,"Holfelder Moritz, 1958",68,67,68
+14,Bündnis Kultur,56,1971,"Hartl Manuela, 1971",55,54,55
+14,Bündnis Kultur,57,1962,"Kaltenbach Frank, 1962",64,63,64
+14,Bündnis Kultur,58,1968,"Fridrich-Schmidt Michaela, 1968",58,57,58
+14,Bündnis Kultur,59,1955,"Hosak-Robb Bärbel, genannt: Bibs 1955",71,70,71
+14,Bündnis Kultur,60,1959,"Plank-Horst Evelyn, 1959",67,66,67
+14,Bündnis Kultur,61,2007,"Scheibl Klara, 2007",19,18,19
+14,Bündnis Kultur,62,1965,"Dombrowski Ralf, 1965",61,60,61
+14,Bündnis Kultur,63,1966,"Purrmann Beate, 1966",60,59,60
+14,Bündnis Kultur,64,1969,"Reinbrecht Thomas, 1969",57,56,57
+14,Bündnis Kultur,65,1966,"Kreitmeyr Brigitte, 1966",60,59,60
+14,Bündnis Kultur,66,1982,"Linke Roman, 1982",44,43,44
+14,Bündnis Kultur,67,1974,"Ildan Nilgün, 1974",52,51,52
+14,Bündnis Kultur,68,2006,"Lipp Clara, 2006",20,19,20
+14,Bündnis Kultur,69,1965,"Lehmann Sabine, 1965",61,60,61
+14,Bündnis Kultur,70,1985,"Tǎutu Florentina, 1985",41,40,41
+14,Bündnis Kultur,71,1966,"Richter Johanna, 1966",60,59,60
+14,Bündnis Kultur,72,1957,"Ochaim Brygida, 1957",69,68,69
+14,Bündnis Kultur,73,1957,"Dr. Schmidt Michael, 1957",69,68,69
+14,Bündnis Kultur,74,1964,"Ruf Christina, 1964",62,61,62
+14,Bündnis Kultur,75,2002,"Schmidt Jan, 2002",24,23,24
+14,Bündnis Kultur,76,1973,"Freiherr von Rechenberg Friedemann, 1973",53,52,53
+14,Bündnis Kultur,77,1957,"Schnitzer Martin, 1957",69,68,69
+14,Bündnis Kultur,78,1969,"Trost Hartmut, 1969",57,56,57
+14,Bündnis Kultur,79,1960,"Leser Beatrix, 1960",66,65,66
+14,Bündnis Kultur,80,1946,"Franz Cornel, 1946",80,79,80

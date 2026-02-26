@@ -1,0 +1,16 @@
+party_no,party,n,pearson_corr_pos_age
+0,OVERALL,958,0.1012587703786789
+1,Christlich-Soziale Union in Bayern e.V.,80,0.0710219988475458
+2,FREIE WÄHLER Bayern / FW FREIE WÄHLER München,80,0.25720907161728407
+3,Alternative für Deutschland,50,-0.25586094374458274
+4,BÜNDNIS 90/DIE GRÜNEN,80,0.3004100652326822
+5,Sozialdemokratische Partei Deutschlands,80,-0.06101088637728574
+6,Ökologisch-Demokratische Partei,80,0.21856783902646804
+7,Freie Demokratische Partei,80,-0.03537330267645662
+8,Die Linke,80,0.2138704086916457
+9,Volt Deutschland,62,0.09823714276296495
+10,"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",32,0.2738341486526115
+11,Wähler*inneninitiative Rosa Liste München e.V.,61,0.13492255537705442
+12,München-Liste,80,0.03368086811521553
+13,Bayernpartei,33,-0.18321692152648555
+14,Bündnis Kultur,80,-0.01595552854023973
